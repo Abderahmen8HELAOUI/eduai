@@ -1,0 +1,307 @@
+{
+  "n_rows": 100000,
+  "n_train": 80000,
+  "n_test": 20000,
+  "fail_rate": 0.2261,
+  "regression_cv": {
+    "Moyenne (référence)": {
+      "r2": -0.0,
+      "mae": 12.6741,
+      "rmse": 15.8449
+    },
+    "Régression linéaire": {
+      "r2": 0.6388,
+      "mae": 7.5909,
+      "rmse": 9.5229
+    },
+    "Random Forest": {
+      "r2": 0.6384,
+      "mae": 7.614,
+      "rmse": 9.5282
+    },
+    "XGBoost": {
+      "r2": 0.6633,
+      "mae": 7.3415,
+      "rmse": 9.1943
+    }
+  },
+  "regression_test": {
+    "r2": 0.6718,
+    "mae": 7.3023,
+    "rmse": 9.1304
+  },
+  "interval": {
+    "margin": 11.8216,
+    "coverage_test": 0.8028
+  },
+  "leakage_demo": {
+    "r2": 0.9871,
+    "mae": 1.4391,
+    "rmse": 1.8094
+  },
+  "all_features_test": {
+    "r2": 0.6719,
+    "mae": 7.3132,
+    "rmse": 9.1293
+  },
+  "n_all_features": 78,
+  "classification_cv": {
+    "Régression logistique": {
+      "roc_auc": 0.8932,
+      "pr_auc": 0.7263,
+      "brier": 0.1051,
+      "recall": 0.8,
+      "precision": 0.5509,
+      "flagged": 0.3284,
+      "threshold": 0.2446
+    },
+    "Random Forest": {
+      "roc_auc": 0.8949,
+      "pr_auc": 0.7305,
+      "brier": 0.105,
+      "recall": 0.8,
+      "precision": 0.5609,
+      "flagged": 0.3225,
+      "threshold": 0.2775
+    },
+    "XGBoost": {
+      "roc_auc": 0.9027,
+      "pr_auc": 0.7484,
+      "brier": 0.1007,
+      "recall": 0.8,
+      "precision": 0.5796,
+      "flagged": 0.3121,
+      "threshold": 0.2596
+    }
+  },
+  "classification_test": {
+    "roc_auc": 0.9003,
+    "pr_auc": 0.743,
+    "brier": 0.1019,
+    "recall": 0.7915,
+    "precision": 0.5671,
+    "flagged": 0.3155,
+    "threshold": 0.2596
+  },
+  "classification_test_05": {
+    "roc_auc": 0.9003,
+    "pr_auc": 0.743,
+    "brier": 0.1019,
+    "recall": 0.5728,
+    "precision": 0.7263,
+    "flagged": 0.1783,
+    "threshold": 0.5
+  },
+  "confusion_test": [
+    [
+      12746,
+      2732
+    ],
+    [
+      943,
+      3579
+    ]
+  ],
+  "fairness": {
+    "gender": {
+      "Female": {
+        "n": 9831.0,
+        "fail_rate": 0.2239,
+        "recall": 0.791,
+        "false_alarm": 0.176
+      },
+      "Male": {
+        "n": 9793.0,
+        "fail_rate": 0.2275,
+        "recall": 0.7908,
+        "false_alarm": 0.1773
+      },
+      "Other": {
+        "n": 376.0,
+        "fail_rate": 0.2473,
+        "recall": 0.8172,
+        "false_alarm": 0.1696
+      }
+    },
+    "family_income": {
+      "High": {
+        "n": 2068.0,
+        "fail_rate": 0.1659,
+        "recall": 0.691,
+        "false_alarm": 0.1409
+      },
+      "Low": {
+        "n": 3849.0,
+        "fail_rate": 0.2868,
+        "recall": 0.8288,
+        "false_alarm": 0.2226
+      },
+      "Lower-Middle": {
+        "n": 5147.0,
+        "fail_rate": 0.2374,
+        "recall": 0.7938,
+        "false_alarm": 0.1873
+      },
+      "Middle": {
+        "n": 6029.0,
+        "fail_rate": 0.2174,
+        "recall": 0.8093,
+        "false_alarm": 0.1734
+      },
+      "Upper-Middle": {
+        "n": 2907.0,
+        "fail_rate": 0.1864,
+        "recall": 0.7306,
+        "false_alarm": 0.1374
+      }
+    },
+    "school_type": {
+      "Charter": {
+        "n": 1966.0,
+        "fail_rate": 0.2172,
+        "recall": 0.7681,
+        "false_alarm": 0.1683
+      },
+      "Private": {
+        "n": 6961.0,
+        "fail_rate": 0.2255,
+        "recall": 0.7892,
+        "false_alarm": 0.1746
+      },
+      "Public": {
+        "n": 11073.0,
+        "fail_rate": 0.228,
+        "recall": 0.7968,
+        "false_alarm": 0.1792
+      }
+    },
+    "urban_rural": {
+      "Rural": {
+        "n": 4004.0,
+        "fail_rate": 0.2283,
+        "recall": 0.7845,
+        "false_alarm": 0.1676
+      },
+      "Suburban": {
+        "n": 7015.0,
+        "fail_rate": 0.2284,
+        "recall": 0.8059,
+        "false_alarm": 0.1764
+      },
+      "Urban": {
+        "n": 8981.0,
+        "fail_rate": 0.2234,
+        "recall": 0.7832,
+        "false_alarm": 0.1805
+      }
+    }
+  },
+  "clustering": [
+    {
+      "k": 2,
+      "inertia": 410474,
+      "silhouette": 0.209,
+      "stability_ari": 0.005
+    },
+    {
+      "k": 3,
+      "inertia": 355573,
+      "silhouette": 0.153,
+      "stability_ari": 0.97
+    },
+    {
+      "k": 4,
+      "inertia": 325292,
+      "silhouette": 0.14,
+      "stability_ari": 0.926
+    },
+    {
+      "k": 5,
+      "inertia": 302836,
+      "silhouette": 0.136,
+      "stability_ari": 0.915
+    },
+    {
+      "k": 6,
+      "inertia": 283938,
+      "silhouette": 0.136,
+      "stability_ari": 0.704
+    },
+    {
+      "k": 7,
+      "inertia": 267288,
+      "silhouette": 0.137,
+      "stability_ari": 0.627
+    }
+  ],
+  "profiles_test": {
+    "acquis": {
+      "previous_exam_score": 76.0022,
+      "study_hours_per_day": 2.0409,
+      "practice_tests_completed": 4.1599,
+      "attendance_percentage": 88.3934,
+      "sleep_hours": 6.8502,
+      "stress_level": 9.8183,
+      "exam_score": 62.0554,
+      "fail": 0.197,
+      "share": 0.2905
+    },
+    "fragile": {
+      "previous_exam_score": 61.0807,
+      "study_hours_per_day": 2.5995,
+      "practice_tests_completed": 4.5544,
+      "attendance_percentage": 79.7343,
+      "sleep_hours": 6.8509,
+      "stress_level": 9.8303,
+      "exam_score": 51.0195,
+      "fail": 0.4541,
+      "share": 0.2697
+    },
+    "intensif": {
+      "previous_exam_score": 70.9219,
+      "study_hours_per_day": 4.4566,
+      "practice_tests_completed": 8.0872,
+      "attendance_percentage": 85.5235,
+      "sleep_hours": 6.9012,
+      "stress_level": 9.778,
+      "exam_score": 69.6716,
+      "fail": 0.0857,
+      "share": 0.2666
+    },
+    "serein": {
+      "previous_exam_score": 69.4923,
+      "study_hours_per_day": 2.8968,
+      "practice_tests_completed": 5.3278,
+      "attendance_percentage": 84.5342,
+      "sleep_hours": 7.57,
+      "stress_level": 7.3107,
+      "exam_score": 66.5611,
+      "fail": 0.136,
+      "share": 0.1731
+    }
+  },
+  "recommendations": {
+    "top_lever_share": {
+      "Examens blancs": 0.5925,
+      "Gestion du stress": 0.1705,
+      "Préparation anticipée": 0.138,
+      "Temps d'étude": 0.0905,
+      "Aucune": 0.0035,
+      "Assiduité": 0.003,
+      "Sommeil": 0.002
+    },
+    "median_potential_gain": 11.5
+  },
+  "importance": {
+    "previous_exam_score": 0.339,
+    "study_hours_per_day": 0.1719,
+    "exam_difficulty": 0.1686,
+    "exam_preparation_days": 0.1006,
+    "practice_tests_completed": 0.0965,
+    "sleep_hours": 0.0371,
+    "attendance_percentage": 0.0353,
+    "stress_level": 0.0318,
+    "time_management_score": 0.0116,
+    "exam_anxiety_level": 0.0075
+  }
+}

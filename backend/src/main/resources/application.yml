@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: eduai-backend
+  datasource:
+    # Par défaut : base H2 dans un fichier local, rien à installer. PostgreSQL via docker compose.
+    url: ${DB_URL:jdbc:h2:file:./data/eduai}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update   # pratique en développement ; préférer Flyway en production
+server:
+  # Pas encore d'authentification : le serveur n'écoute que sur cette machine.
+  address: ${SERVER_ADDRESS:127.0.0.1}
+  port: 8080
+eduai:
+  ml-url: ${ML_URL:http://localhost:8000}
